@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CENTRO PAN| Panadería en San Vicente de Chucurí</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fffaf3;
+      color: #4a3c2a;
+    }
+
+    header {
+      background-color: #d8a25e;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-family: "Georgia", serif;
+      font-size: 1.8em;
+      color: #fff;
+      margin: 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #f5e9d3;
+    }
+
+    .hero {
+      background-image: url('https://proingra.com/wp-content/uploads/2022/07/04-AGO-BRAHMAN-I.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 70vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 3em;
+      background-color: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    section {
+      padding: 50px 10%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+      color: #8b5e34;
+    }
+
+    .about {
+      background-color: #f8ede3;
+      padding: 40px;
+      border-radius: 10px;
+      line-height: 1.7em;
+      font-size: 1.1em;
+    }
+
+    .productos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .producto {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .producto:hover {
+      transform: scale(1.05);
+    }
+
+    .producto img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .producto h3 {
+      margin: 10px;
+      font-size: 1.2em;
+    }
+
+    .producto p {
+      margin: 10px;
+      color: #6b5b45;
+    }
+
+    .contacto {
+      background-color: #f3e6d4;
+      padding: 40px 10%;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: 0;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      background-color: #4a3c2a;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    .boton-whatsapp {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .boton-whatsapp:hover {
+      background-color: #1eb655;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Centro Pan</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#productos">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h1><font color="FFFF">BUEN PRODUCTO DE BUENA CALIDAD</h1></font>
+  </section>
+
+  <section id="nosotros">
+    <h2>Sobre Nuestra Panadería</h2>
+    <div class="about">
+      <p>MISION</p>
+      <p>En centro pan nuestro objetivo es proporcionar a nuestros clientes productos de panaderia y cafeteria de la mejor calidad, frescos y deliciosos</p>
+      <P> VISION </P>
+      <p>Nuestro proposito en 2035 es ser la referencia de la panaderia chucureña
+        y animar a los turistas a expandir nuestros productos por todo el departamento
+      </p>
+       
+       <p>RESEÑA HISTORICA</p>
+
+      <p>Centro Pan fue fundada en el año 2003 por la familia Acevedo Uribe. Contamos con un equipo de 15 personas y estamos ubicados en el centro del pueblo.
+        El negocio comenzó como una panadería familiar, motivado por la falta de establecimientos similares en San Vicente.
+        En 2005, incorporamos a nuestros primeros empleados, ampliando así nuestro equipo de trabajo.
+        A lo largo de los años, los habitantes del municipio continúan recomendándonos, gracias a la calidad y el servicio que ofrecemos.
+        
+        En 2020, atravesamos una crisis debido a la pandemia, lo que redujo considerablemente nuestros ingresos. Sin embargo, seguimos adelante con esfuerzo y dedicación.
+        En 2021, implementamos el servicio a domicilio, facilitado por nuestras tarjetas timbradas, lo que nos permitió acercarnos aún más a nuestros clientes y mantener nuestra conexión con la comunidad.</p>
+    </div>
+  </section>
+
+  <section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+      <div class="producto">
+        <img src="https://elmolinodelartesano.com/wp-content/uploads/2018/08/pan-artesanal.jpg" alt="Pan artesanal">
+        <h3>Pan Artesanal</h3>
+        <p>Elaborado con masa madre y horneado a diario, perfecto para acompañar tus comidas.</p>
+      </div>
+      <div class="producto">
+        <img src="https://lh6.googleusercontent.com/proxy/t5A8xEElLnr2tSTvJodF5bQfCWJ5nG81RKTbVepyzLFTLO9mhoI54XTwSbqgq0wFJ95XVfHDM5kJC_mEbbLqTmEEWQAKRTH6CbQd5wbF" alt="Croissant">
+        <h3>Croissants</h3>
+        <p>Hojaldres mantecosos y suaves, ideales para tus mañanas con café.</p>
+      </div>
+      <div class="producto">
+        <img src="https://cdn.unotv.com/images/2024/12/postres-130645-1024x576.jpeg" alt="Tartas">
+        <h3>Tartas y Pasteles</h3>
+        <p>Endulza tus momentos con nuestras tartas de frutas y postres caseros.</p>
+     
+             </div>
+      <div class="producto">
+        <img src="https://editorialtelevisa.brightspotcdn.com/dims4/default/644ae1c/2147483647/strip/false/crop/1200x702+0+0/resize/1200x702!/quality/90/?url=https%3A%2F%2Fk2-prod-editorial-televisa.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb7%2F29%2Fe1b4774d4fe9b811441801b88c5e%2Fpan-dulce-mexico.jpg" alt="Pan dulce">
+        <h3>Pan Dulce</h3>
+        <p>Una delicia tradicional chucureña, suave, esponjosa y llena de sabor.</p>
+      </div>
+      <div class="producto">
+        <img src=" https://www.paulinacocina.net/wp-content/uploads/2024/05/receta-de-brazo-de-reina-Paulina-Cocina-Recetas-2-1722444283.jpg"alt="Pan dulce">
+        <h3>brazo de reina</h3>
+        <p>Una delicia tradicional chucureña, suave, esponjosa y llena de sabor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p><strong> Dirección:</strong> Calle Principal #12, San Vicente de Chucurí, Santander</p>
+    <p><strong> Teléfono:</strong> +57 321 4067959</p>
+    <p><strong> Email:</strong> contacto@centropan.com</p>
+    <a class="boton-whatsapp" href="https://wa.me/573105551234" target="_blank">💬 Escríbenos por WhatsApp</a>
+
+    <h3 style="margin-top:40px;">Encuéntranos aquí:</h3>
+    <iframe 
+      src="https://www.google.com/maps?q=San+Vicente+de+Chucurí,+Santander,+Colombia&output=embed">
+    </iframe>
+  </section>
+
+  <footer>
+    <p>© 2025 Centro Pan - San Vicente de Chucurí | Horneando tradición y sabor.</p>
+  </footer>
+
+</body>
+
